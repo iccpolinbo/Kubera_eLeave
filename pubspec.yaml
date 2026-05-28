@@ -43,6 +43,22 @@ dev_dependencies:
   file_picker: ^8.0.0
   quickalert: 1.0.1
   image_picker: ^1.1.2
+  http: ^1.6.0
+  flutter_secure_storage: ^9.0.0
+  shared_preferences: ^2.2.3
+  dropdown_button2: ^2.3.9
+  provider: ^6.1.2
+  flutter_launcher_icons: ^0.14.4
+  open_file: ^3.3.2
+  path_provider: ^2.1.0
+#
+#flutter_launcher_icons:
+#  android: true
+#  ios: true
+#  image_path: "assets/images/eleave.jpg"
+
+#  adaptive_icon_background: "#ffffff"
+#  adaptive_icon_foreground: "assets/images/eleave.jpg"
 
 
 
