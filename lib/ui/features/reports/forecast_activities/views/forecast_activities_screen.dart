@@ -908,7 +908,7 @@ class _ForecastActivitiesPageState extends State<ForecastActivitiesPage> {
                     decoration: BoxDecoration(
                       color: primaryBlue.withAlpha(20),
                       shape: BoxShape.circle,
-                      border: Border.all(color: primaryBlue.withAlpha(60)),
+                      border: Border.all(color: primaryBlue.withAlpha(50)),
                     ),
                     child: const Icon(
                       Icons.info_outline_rounded,
